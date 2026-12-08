@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>소액결제위키 지식백과 | 통신사 정책 오류·한도 해결 센터 | 팔공티켓</title>
+    <meta name="description" content="팔공티켓 소액결제위키 백과사전. 다날 414 오류, SKT·KT·LGU+ 한도 확인법, 구글 콘텐츠이용료 차단 우회, 원스토어 컬쳐랜드 및 신용카드 할부 정산 가이드 총정리.">
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+    <link rel="shortcut icon" href="/assets/images/80tk.ico" type="image/x-icon">
+    <link rel="canonical" href="https://80tk.kr/wiki">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="팔공티켓">
+    <meta property="og:title" content="팔공티켓 소액결제위키 | 실시간 정책 해결 지식백과">
+    <meta property="og:description" content="휴대폰 결제 정책 제한 및 스토어 인앱 한도 차단 해결법 8대 전문 가이드.">
+    <meta property="og:image" content="https://80tk.kr/og-image.png">
+    <meta property="og:url" content="https://80tk.kr/wiki">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "팔공티켓", "item": "https://80tk.kr/" },
+            { "@type": "ListItem", "position": 2, "name": "소액결제위키", "item": "https://80tk.kr/wiki" }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "팔공티켓 소액결제위키 핵심 가이드 8선",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "다날 정책 코드 414 원인 및 미납 한도 해결 우회 가이드", "url": "https://80tk.kr/danal-414" },
+            { "@type": "ListItem", "position": 2, "name": "신용카드 상품권 현금화 안전 수수료 및 불법 사기 예방법", "url": "https://80tk.kr/creditcard-safety" },
+            { "@type": "ListItem", "position": 3, "name": "구글 콘텐츠이용료 현금화 정책 한도 초과 및 차단 우회 가이드", "url": "https://80tk.kr/google-contentpay" },
+            { "@type": "ListItem", "position": 4, "name": "2026년 SKT 소액결제현금화 한도 조회 및 미납 차단 해결법", "url": "https://80tk.kr/skt-guide-2026" },
+            { "@type": "ListItem", "position": 5, "name": "휴대폰 요금 연체 미납 소액결제 정책 해결 및 현금화 우회 가이드", "url": "https://80tk.kr/phone-bill-overdue-cash" },
+            { "@type": "ListItem", "position": 6, "name": "원스토어 소액결제 한도 및 컬쳐랜드 모바일 상품권 현금화 방법", "url": "https://80tk.kr/onestore-cultureland-guide" },
+            { "@type": "ListItem", "position": 7, "name": "24시간 소액결제 현금화 심야 주말 즉시 입금 처리 센터", "url": "https://80tk.kr/24hours-instant-cash" },
+            { "@type": "ListItem", "position": 8, "name": "신용카드 잔여한도 상품권 현금화 및 최대 12개월 무이자 할부 활용법", "url": "https://80tk.kr/reditcard-installment-cash" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        :root { --bg-white: #FFFFFF; --bg-light: #F8FAFC; --line: #E2E8F0; --text-dark: #0F172A; --text-muted: #475569; --point-blue: #0099E5; --point-cyan: #1AD4FF; --point-yellow: #FDD80D; }
+        * { box-sizing: border-box; }
+        html { overflow-x: hidden; }
+        body { margin: 0; padding: 0; background: var(--bg-light); color: var(--text-dark); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif; line-height: 1.7; padding-bottom: calc(80px + env(safe-area-inset-bottom)); word-break: keep-all; overflow-x: hidden; }
+        a { color: inherit; text-decoration: none; }
+        .wrapper { max-width: 820px; margin: 0 auto; background: var(--bg-white); min-height: 100vh; box-shadow: 0 0 24px rgba(15,23,42,0.06); }
+        header { background: rgba(255,255,255,0.97); padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 3px solid var(--point-cyan); position: sticky; top: 0; z-index: 10001; }
+        .menu-btn { font-size: 24px; cursor: pointer; color: var(--text-dark); background: none; border: none; padding: 4px; line-height: 1; }
+        .logo-text { font-size: 28px; font-weight: 900; letter-spacing: -1.2px; margin: 0; }
+        .logo-text a span { color: var(--point-blue); }
+        .header-tel { font-size: 13px; font-weight: 800; color: var(--point-blue); background: #EFF6FF; padding: 6px 11px; border-radius: 999px; white-space: nowrap; }
+        .side-drawer { position: fixed; top: 0; left: -280px; width: 280px; height: 100%; background: #0F172A; color: #fff; z-index: 10003; transition: left 0.25s ease; padding: 22px; }
+        .side-drawer.open { left: 0; }
+        .drawer-close { text-align: right; font-size: 26px; cursor: pointer; margin-bottom: 18px; }
+        .drawer-menu-list { display: flex; flex-direction: column; gap: 16px; }
+        .drawer-menu-list a { color: #F8FAFC; font-size: 16px; font-weight: 700; padding-bottom: 10px; border-bottom: 1px solid #334155; }
+        .drawer-mask { position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 10002; display: none; }
+        .drawer-mask.open { display: block; }
+        .category-nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 18px; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+        .category-nav::-webkit-scrollbar { display: none; }
+        .category-nav a { background: #F8FAFC; color: #334155; padding: 8px 15px; border-radius: 999px; font-size: 13.5px; font-weight: 700; white-space: nowrap; border: 1px solid var(--line); }
+        .category-nav a.active, .category-nav a:hover { background: var(--point-blue); color: #fff; border-color: var(--point-blue); }
+        .wiki-archive-body { padding: 28px 20px 36px; }
+        .breadcrumb { font-size: 12.5px; color: var(--text-muted); margin-bottom: 10px; text-align: center; }
+        .wiki-archive-body h1 { font-size: clamp(22px, 3.5vw, 27px); margin: 0 0 10px; font-weight: 900; text-align: center; }
+        .wiki-archive-intro { font-size: 14px; color: var(--text-muted); text-align: center; margin: 0 0 26px; }
+        .wiki-grid { display: flex; flex-direction: column; gap: 14px; }
+        .wiki-card { background: #fff; padding: 18px 20px; border-radius: 12px; border: 1px solid var(--line); transition: 0.15s; }
+        .wiki-card:hover { border-color: var(--point-blue); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,153,229,0.08); }
+        .wc-tag { display: inline-block; font-size: 11px; font-weight: 800; color: var(--point-blue); background: #EFF6FF; padding: 3px 9px; border-radius: 6px; margin-bottom: 8px; }
+        .wiki-card h2 { margin: 0 0 6px; color: var(--text-dark); font-size: 16.5px; font-weight: 850; line-height: 1.4; }
+        .wiki-card p { margin: 0; color: #475569; font-size: 13.5px; line-height: 1.6; }
+        footer { background: #F8FAFC; border-top: 1px solid var(--line); padding: 28px 20px 40px; text-align: center; font-size: 12.5px; color: #64748B; }
+        footer strong { color: var(--text-dark); font-size: 14px; }
+        footer p { margin: 5px 0; }
+        .action-bar { position: fixed; bottom: 0; left: 0; right: 0; height: calc(64px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #fff; display: flex; z-index: 10000; box-shadow: 0 -3px 16px rgba(0,0,0,0.09); border-top: 1px solid var(--line); }
+        .action-item { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.25; padding: 6px 4px; }
+        .action-item .a-top { font-size: 14.5px; font-weight: 900; white-space: nowrap; }
+        .action-item .a-sub { font-size: 11.5px; font-weight: 700; opacity: 0.92; white-space: nowrap; margin-top: 2px; }
+        .action-item.phone { background: #00B839; color: #fff; }
+        .action-item.channel { background: var(--point-yellow); color: #111; }
+    </style>
+</head>
+<body>
+
+<div id="drawer-mask" class="drawer-mask" onclick="toggleMenu(false)"></div>
+<div id="side-drawer" class="side-drawer">
+    <div class="drawer-close" onclick="toggleMenu(false)">&times;</div>
+    <div class="drawer-menu-list">
+        <a href="/">홈 (팔공티켓)</a>
+        <a href="/micropay-cash">소액결제현금화</a>
+        <a href="/creditcard-cash">신용카드현금화</a>
+        <a href="/infopay-cash">정보이용료현금화</a>
+        <a href="/content-cash">콘텐츠이용료현금화</a>
+        <a href="/wiki" style="color: var(--point-yellow);">📚 소액결제위키</a>
+    </div>
+</div>
+
+<div class="wrapper">
+    <header>
+        <button type="button" class="menu-btn" onclick="toggleMenu(true)" aria-label="메뉴 열기">☰</button>
+        <div class="logo-text"><a href="/">팔공<span>티켓</span></a></div>
+        <a href="tel:010-8180-4480" class="header-tel">📞 24시 상담</a>
+    </header>
+
+    <nav class="category-nav" aria-label="핵심 서비스 메뉴">
+        <a href="/">홈</a>
+        <a href="/micropay-cash">소액결제현금화</a>
+        <a href="/creditcard-cash">신용카드현금화</a>
+        <a href="/infopay-cash">정보이용료현금화</a>
+        <a href="/content-cash">콘텐츠이용료현금화</a>
+        <a href="/wiki" class="active">소액결제위키</a>
+    </nav>
+
+    <main class="wiki-archive-body">
+        <div class="breadcrumb"><a href="/">팔공티켓</a> &gt; 소액결제위키</div>
+        <h1>팔공 지식백과 | 소액결제위키 가이드 센터</h1>
+        <p class="wiki-archive-intro">통신사별 한도 규정부터 다날 정책 오류 대처법, 신용카드 할부 매입까지 핵심 실무 가이드를 정리했습니다.</p>
+
+        <div class="wiki-grid">
+            <a href="/danal-414">
+                <div class="wiki-card">
+                    <span class="wc-tag">정책 해결 · 다날 414</span>
+                    <h2>다날 정책 코드 414 원인 및 미납 한도 해결 우회 가이드</h2>
+                    <p>휴대폰 소액결제 미납 및 신규 회선에서 발생하는 다날 정책 414 오류 원인 분석 및 결제대행사 차단 우회 정산 팁을 상세히 안내합니다.</p>
+                </div>
+            </a>
+            <a href="/creditcard-safety">
+                <div class="wiki-card">
+                    <span class="wc-tag">신용카드 · 안전 수칙</span>
+                    <h2>신용카드 상품권 현금화 안전 수수료 및 불법 사기 예방법</h2>
+                    <p>신용카드 잔여한도 상품권 매입 시 실질 수수료 비교 및 불법 카드깡 사칭 피해를 방지하는 3대 보안 원칙을 공유합니다.</p>
+                </div>
+            </a>
+            <a href="/google-contentpay">
+                <div class="wiki-card">
+                    <span class="wc-tag">구글 결제 · 정보이용료</span>
+                    <h2>구글 콘텐츠이용료 현금화 정책 한도 초과 및 차단 우회 가이드</h2>
+                    <p>구글 플레이스토어 인앱 결제 시 발생하는 콘텐츠이용료 한도 초과 원인과 통신사 정책 제한 우회 정산 루트를 안내합니다.</p>
+                </div>
+            </a>
+            <a href="/skt-guide-2026">
+                <div class="wiki-card">
+                    <span class="wc-tag">SKT · 한도 조회</span>
+                    <h2>2026년 SKT 소액결제현금화 한도 조회 및 미납 차단 해결법</h2>
+                    <p>SKT T월드 실시간 한도 확인법과 미납 정책 차단 시 안전하게 비상금을 마련하는 정석 루트를 정리했습니다.</p>
+                </div>
+            </a>
+            <a href="/phone-bill-overdue-cash">
+                <div class="wiki-card">
+                    <span class="wc-tag">미납 · 연체 우회</span>
+                    <h2>휴대폰 요금 연체 미납 소액결제 정책 해결 및 현금화 우회 가이드</h2>
+                    <p>휴대폰 요금 미납·연체가 있어도 확인해 볼 수 있는 소액결제 및 정보이용료 우회 정산 기준을 안내합니다.</p>
+                </div>
+            </a>
+            <a href="/onestore-cultureland-guide">
+                <div class="wiki-card">
+                    <span class="wc-tag">원스토어 · 컬쳐랜드</span>
+                    <h2>원스토어 소액결제 한도 및 컬쳐랜드 모바일 상품권 현금화 방법</h2>
+                    <p>원스토어 컬쳐랜드 문화상품권 후불 구매 한도와 통신 3사별 승인 한도 및 5분 즉시 정산 프로세스를 확인하세요.</p>
+                </div>
+            </a>
+            <a href="/24hours-instant-cash">
+                <div class="wiki-card">
+                    <span class="wc-tag">24시 · 주말·심야</span>
+                    <h2>24시간 소액결제 현금화 심야 주말 즉시 입금 처리 센터</h2>
+                    <p>은행 점검 시간(23:30~00:30) 제외 주말·공휴일·새벽에도 5분 안에 완료되는 비상금 정산 안내.</p>
+                </div>
+            </a>
+            <a href="/reditcard-installment-cash">
+                <div class="wiki-card">
+                    <span class="wc-tag">신용카드 · 무이자 할부</span>
+                    <h2>신용카드 잔여한도 상품권 현금화 및 최대 12개월 무이자 할부 활용법</h2>
+                    <p>신용도 하락 없이 무이자·분할 할부 혜택을 활용해 월 상환 부담을 줄이는 안전 정산 전략.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>팔공티켓 | 소액결제·정보이용료·신용카드 공식 정산 센터</strong></p>
+        <p>사업자등록번호: 455-70-00746 · 24시 직통상담: 010-8180-4480</p>
+        <p>© 2026 팔공티켓 (80tk.kr). All rights reserved.</p>
+    </footer>
+</div>
+
+<div class="action-bar">
+    <a href="tel:010-8180-4480" class="action-item phone">
+        <span class="a-top">📞 전화 바로연결</span>
+        <span class="a-sub">010-8180-4480</span>
+    </a>
+    <a href="https://80tk.channel.io" class="action-item channel" target="_blank" rel="noopener noreferrer">
+        <span class="a-top">💬 24시 채널톡</span>
+        <span class="a-sub">실시간 1:1 빠른상담</span>
+    </a>
+</div>
+
+<script>
+    function toggleMenu(open) {
+        document.getElementById('side-drawer').classList.toggle('open', open);
+        document.getElementById('drawer-mask').classList.toggle('open', open);
+    }
+</script>
+</body>
+</html>
